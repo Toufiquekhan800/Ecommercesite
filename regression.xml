@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Regresssion Suit">
+    <listeners>
+        <listener class-name="utils.ExtentReportManager"></listener>
+    </listeners>
+    <test name="Ecommerce site test">
+        <groups>
+            <run>
+                <include name="Regression"/>
+            </run>
+        </groups>
+        
+        <packages>
+            <package name="EcommerceSite.TestCses"></package>
+        </packages>
+    </test>
+</suite>

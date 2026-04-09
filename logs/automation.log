@@ -1,0 +1,378 @@
+2026-01-19 16:41:48 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-19 16:41:48 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-19 16:42:05 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-01-19 16:42:05 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-01-19 16:43:13 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-19 16:43:13 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-19 16:43:25 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-01-19 16:43:25 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-01-19 17:03:31 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-19 17:03:31 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-19 17:03:43 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-01-19 17:03:43 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-01-19 17:04:02 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-01-19 17:04:12 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-01-27 16:42:01 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-27 16:42:01 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-27 16:42:16 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-01-27 16:42:31 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-01-27 16:43:44 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-01-27 16:43:45 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-01-27 16:43:45 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-01-27 17:24:40 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-27 17:24:40 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-27 17:24:53 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-01-27 17:24:53 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-01-27 17:25:08 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-01-27 17:25:19 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-01-27 17:27:21 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-01-27 17:27:24 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-01-27 17:27:24 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-01-27 17:27:34 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-01-27 17:27:36 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-01-27 17:27:42 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-01-27 17:27:49 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying he payment page**
+2026-01-27 17:28:03 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-01-27 17:28:04 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-01-27 17:35:10 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-27 17:35:10 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-27 17:35:27 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-01-27 17:35:42 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-01-27 17:37:46 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-01-27 17:37:46 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-01-27 17:37:46 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-01-27 17:51:56 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-27 17:51:56 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-27 17:52:09 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-01-27 17:52:09 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-01-27 17:52:26 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-01-27 17:52:37 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-01-27 17:54:19 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-01-27 17:54:20 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-01-27 17:54:20 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-01-29 17:51:35 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-29 17:51:35 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-29 17:53:02 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-29 17:53:02 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-29 17:53:20 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-01-29 17:53:21 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-01-29 17:54:57 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-01-29 17:55:20 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-01-29 18:35:28 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-01-29 18:35:29 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-01-29 18:35:41 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-01-29 18:35:42 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-01-29 18:38:57 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-01-29 18:39:52 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 18:31:46 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 18:31:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 18:31:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 18:31:57 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 18:31:59 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-12 18:32:05 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-12 18:32:13 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying he payment page**
+2026-02-12 18:32:13 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-12 18:32:14 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-12 18:57:43 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 18:57:53 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 18:57:54 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 18:58:03 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 18:58:05 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-12 18:58:11 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-12 18:58:24 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying he payment page**
+2026-02-12 18:58:24 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-12 18:58:25 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-12 18:59:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 18:59:51 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 18:59:52 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:00:00 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 19:00:02 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-12 19:00:11 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-12 19:00:23 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying he payment page**
+2026-02-12 19:00:23 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-12 19:00:24 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-12 19:00:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:00:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:00:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:01:24 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:01:33 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:01:33 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:01:43 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 19:01:46 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-12 19:01:55 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-12 19:02:05 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying he payment page**
+2026-02-12 19:02:05 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-12 19:02:06 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-12 19:03:14 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:03:15 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:03:15 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:06:27 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:06:39 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:06:39 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:07:23 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:07:29 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:07:29 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:08:58 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:09:02 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:09:02 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:09:42 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:09:46 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:09:46 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:09:58 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 19:10:05 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-12 19:11:57 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:12:04 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:12:04 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:12:13 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 19:12:14 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-12 19:12:58 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:13:05 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:13:05 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:13:15 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 19:13:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-12 19:18:51 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:18:51 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:18:51 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:27:43 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:27:57 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:27:57 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:29:39 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:29:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:29:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:30:07 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 19:30:12 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-12 19:32:55 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:39:07 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:39:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:39:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:40:12 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:40:22 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:40:22 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:40:31 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 19:40:33 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-12 19:40:40 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-12 19:42:13 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-12 19:42:20 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-12 19:42:20 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-12 19:42:29 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-12 19:42:36 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-13 17:41:04 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-02-13 17:41:04 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-02-13 17:41:17 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-02-13 17:41:17 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-02-13 17:41:39 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-02-13 17:41:53 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-02-13 17:44:09 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 17:44:10 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 17:44:10 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 18:06:01 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 18:06:07 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 18:06:07 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 18:09:25 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 18:09:29 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 18:09:29 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 18:09:39 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-13 18:09:42 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-13 18:11:04 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 18:11:04 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 18:11:04 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 19:35:50 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 19:36:04 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 19:36:04 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 19:36:20 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-13 19:36:24 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-13 19:52:51 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 19:52:58 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 19:52:58 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 19:53:06 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-13 19:53:08 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-13 19:53:15 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-13 19:53:15 INFO  EcommerceSite.TestCses.PlaceOrderTest - **New account created sucessfully!**
+2026-02-13 19:53:57 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying he payment page**
+2026-02-13 19:53:57 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-13 19:53:58 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-13 19:54:39 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 19:54:39 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 19:54:39 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 19:57:01 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 19:57:07 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 19:57:07 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 19:57:16 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-13 19:57:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-13 19:57:25 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-13 19:57:25 INFO  EcommerceSite.TestCses.PlaceOrderTest - **New account created sucessfully!**
+2026-02-13 19:57:44 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying he payment page**
+2026-02-13 19:57:44 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-13 19:57:45 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-13 20:01:01 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 20:01:09 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 20:01:09 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 20:01:17 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-13 20:01:20 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-13 20:01:25 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-13 20:01:25 INFO  EcommerceSite.TestCses.PlaceOrderTest - **New account created sucessfully!**
+2026-02-13 20:01:44 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying he payment page**
+2026-02-13 20:01:44 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-13 20:01:44 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-13 20:55:06 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 20:55:30 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 20:55:30 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 20:55:44 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-13 20:55:47 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-13 23:55:10 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-13 23:55:20 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-13 23:55:20 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-13 23:55:29 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-13 23:55:32 INFO  EcommerceSite.TestCses.PlaceOrderTest - **new register**
+2026-02-14 00:04:55 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-14 00:04:55 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-14 00:04:55 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-14 00:05:49 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-14 00:05:49 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-14 00:05:49 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-14 00:07:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-14 00:07:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-14 00:07:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-14 00:15:26 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-14 00:15:27 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-14 00:15:27 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-14 00:16:35 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-14 00:16:35 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-14 00:16:35 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-14 00:20:45 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-14 00:20:45 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-14 00:20:45 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-14 00:30:05 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-14 00:30:05 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-14 00:30:06 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to cart**
+2026-02-14 00:31:56 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-14 00:31:56 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-14 00:31:56 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-02-14 00:33:46 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-02-14 00:33:46 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-02-14 00:33:52 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-02-14 00:33:52 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-02-14 00:34:05 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-02-14 00:34:30 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-02-14 00:37:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-14 00:37:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-14 00:37:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-02-17 15:57:02 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-02-17 15:57:02 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-02-17 15:57:15 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-02-17 15:57:15 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-02-17 15:58:15 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-02-17 15:58:38 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-02-17 16:01:27 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-02-17 16:01:27 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-02-17 16:01:35 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-02-17 16:01:35 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-02-17 16:02:12 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-02-17 16:02:23 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-02-17 16:04:44 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-17 16:04:46 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-17 16:04:47 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-02-17 16:04:55 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-17 16:04:57 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Entering new register details**
+2026-02-17 16:05:10 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-17 16:05:10 INFO  EcommerceSite.TestCses.PlaceOrderTest - **New account created sucessfully!**
+2026-02-18 17:03:34 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-18 17:03:37 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-18 17:03:37 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-02-18 17:03:44 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-18 17:03:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Entering new register details**
+2026-02-18 17:03:54 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-18 17:03:54 INFO  EcommerceSite.TestCses.PlaceOrderTest - **New account created sucessfully!**
+2026-02-18 17:04:11 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying the payment page**
+2026-02-18 17:04:11 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-18 17:04:12 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-18 17:04:19 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-02-18 17:04:31 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-02-18 17:04:43 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-02-18 17:04:43 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-02-18 17:04:51 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-02-18 17:04:51 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-02-18 17:10:11 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-18 17:10:15 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-18 17:10:15 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-02-18 17:10:23 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-18 17:10:25 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Entering new register details**
+2026-02-18 17:10:30 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-18 17:10:30 INFO  EcommerceSite.TestCses.PlaceOrderTest - **New account created sucessfully!**
+2026-02-18 17:10:52 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying the payment page**
+2026-02-18 17:10:52 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-18 17:10:53 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-18 17:11:35 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-02-18 17:11:45 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-02-18 17:11:58 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-02-18 17:11:58 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-02-18 17:12:05 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-02-18 17:12:05 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-02-18 17:50:11 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-18 17:50:14 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-18 17:50:14 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-02-18 17:50:24 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-02-18 17:50:34 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Entering new register details**
+2026-02-18 17:50:40 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-02-18 17:50:40 INFO  EcommerceSite.TestCses.PlaceOrderTest - **New account created sucessfully!**
+2026-02-18 17:50:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verying the payment page**
+2026-02-18 17:50:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **fill payment information**
+2026-02-18 17:50:49 INFO  EcommerceSite.TestCses.PlaceOrderTest - **placed order**
+2026-02-18 17:51:29 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-02-18 17:51:38 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-02-18 17:51:51 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-02-18 17:51:51 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-02-18 17:51:58 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-02-18 17:51:58 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-02-18 18:50:28 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-02-18 18:50:31 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-02-18 18:50:31 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-02-18 18:51:57 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-02-18 18:52:13 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-02-18 18:52:22 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-02-18 18:52:22 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-02-18 18:52:36 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-02-18 18:52:36 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-03-02 09:20:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-03-02 09:20:19 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-03-02 09:20:19 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-03-02 09:21:12 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-03-02 09:21:24 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-03-02 09:21:39 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-03-02 09:21:39 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-03-02 09:21:45 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-03-02 09:21:45 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-04-09 15:05:55 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-04-09 15:06:07 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-04-09 15:06:07 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-04-09 15:06:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-04-09 15:06:21 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Entering new register details**
+2026-04-09 15:07:13 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-04-09 15:07:51 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-04-09 15:08:19 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-04-09 15:08:19 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-04-09 15:08:29 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-04-09 15:08:30 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-04-09 15:23:48 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-04-09 15:23:58 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-04-09 15:23:59 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-04-09 15:24:09 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-04-09 15:27:19 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-04-09 15:28:03 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-04-09 15:28:27 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-04-09 15:28:27 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-04-09 15:28:37 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-04-09 15:28:38 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
+2026-04-09 15:50:42 INFO  EcommerceSite.TestCses.PlaceOrderTest - **PlaceOrderRegisterwhileCheckout started**
+2026-04-09 15:50:55 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Chcking the product availality**
+2026-04-09 15:50:55 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Adding product to the cart**
+2026-04-09 15:51:08 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying the cart**
+2026-04-09 15:51:18 INFO  EcommerceSite.TestCses.PlaceOrderTest - **Entering new register details**
+2026-04-09 15:51:34 INFO  EcommerceSite.TestCses.PlaceOrderTest - **verifying new account**
+2026-04-09 15:51:35 INFO  EcommerceSite.TestCses.PlaceOrderTest - **New account created sucessfully!**
+2026-04-09 15:52:25 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateExistingLogIn**
+2026-04-09 15:53:02 INFO  EcommerceSite.TestCses.SingupLoginTest - **validateIncorrectLogIn**
+2026-04-09 15:53:31 INFO  EcommerceSite.TestCses.SingupLoginTest - **verify_SingUp started**
+2026-04-09 15:53:31 INFO  EcommerceSite.TestCses.SingupLoginTest - **Click singup | Login link**
+2026-04-09 15:53:49 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created**
+2026-04-09 15:53:50 INFO  EcommerceSite.TestCses.SingupLoginTest - **Account Created confirm**
