@@ -483,3 +483,13 @@ com.browserstack.testOps.RequestException: Non 200 response
 15:54:26.496 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
 15:54:26.496 [Thread-0] INFO  c.browserstack.BrowserStackJavaAgent - SDK run ended for id: 76cf87d0-59ff-4ec8-8bc7-adc49e02ab13, testhub id: 7h2xabgtzsylcwq1yqhj8tkim7c5blsiuvgk5dos
 15:54:26.496 [Thread-0] INFO  c.b.config.BrowserStackConfig - INFO
+00:58:27.584 [main] TRACE c.b.config.BrowserStackConfig - isGaugeTestOpsSession called with testObservabilityExplicit: false, framework: null, returning: false
+00:58:42.721 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\user\IdeaProjects\EcommerceSite\log\key-metrics.json
+00:58:42.767 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\user\IdeaProjects\EcommerceSite\log\key-metrics.json
+00:58:46.986 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\user\IdeaProjects\EcommerceSite\log\key-metrics.json
+00:58:46.988 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\user\IdeaProjects\EcommerceSite\log\key-metrics.json
+00:58:52.114 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\user\IdeaProjects\EcommerceSite\log\key-metrics.json
+00:58:52.118 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\user\IdeaProjects\EcommerceSite\log\key-metrics.json
+00:58:56.160 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\user\IdeaProjects\EcommerceSite\log\key-metrics.json
+00:58:56.163 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\user\IdeaProjects\EcommerceSite\log\key-metrics.json
+00:58:57.756 [main] DEBUG c.b.monitoring.PerformanceTester - Failed to append key metrics to file C:\Users\user\IdeaProjects\EcommerceSite\log\key-metrics.json
